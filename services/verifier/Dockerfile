@@ -2,7 +2,7 @@
 # Pinned by digest for OpenSSF Scorecard Pinned-Dependencies; dependabot.yml has a `docker`
 # ecosystem entry for this directory, so the digest is refreshed weekly rather than frozen.
 # Digest of node:24-slim as resolved by the scorecard scan of 2026-10-30.
-FROM node:24-slim@sha256:01d566e8d94d8c619591d78652babfccd3c6992a3dffa9ed5ab39e11cf6c70e9 AS runner
+FROM node:24-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f AS runner
 
 WORKDIR /app
 
