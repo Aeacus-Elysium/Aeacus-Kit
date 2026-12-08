@@ -1,0 +1,40 @@
+{
+  "name": "@aeacus/testing",
+  "version": "0.3.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "A real Aeacus network in one process for tests: an EVM with the Aeacus contracts, the facilitator, the verifier, funded agents.",
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "test": "vitest run --root ../.. --dir .",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "@aeacus/adapters": "workspace:*",
+    "@aeacus/agent": "workspace:*",
+    "@aeacus/contracts-client": "workspace:*",
+    "@aeacus/facilitator": "workspace:*",
+    "@aeacus/core": "workspace:*",
+    "@aeacus/seller": "workspace:*",
+    "@aeacus/verifier": "workspace:*",
+    "@hono/node-server": "^2.1.5",
+    "@x402/core": "2.28.0",
+    "hardhat": "^3.24.0",
+    "viem": "^2.58.10",
+    "@witness/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "express": "^5.1.0",
+    "hono": "^4.13.23"
+  },
+  "files": [
+    "dist"
+  ]
+}

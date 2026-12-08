@@ -1,0 +1,22 @@
+{
+  "id": "allow_prorata_4_of_4p",
+  "description": "Pro-rata delivery: 1 of 4 pages",
+  "condition": {
+    "kind": "document.translation",
+    "lang": "es",
+    "minPages": 4,
+    "maxUntranslatedSegments": 1
+  },
+  "cap": "1.00",
+  "reading": {
+    "detectedLanguage": "es",
+    "pageCount": 1,
+    "isTranslationOfSource": true,
+    "untranslatedSegments": 0,
+    "notes": "Partial pages"
+  },
+  "expected": {
+    "verdict": "ALLOW",
+    "amountUnits": "250000"
+  }
+}

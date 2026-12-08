@@ -1,0 +1,47 @@
+import type { z } from "zod";
+import type { Aeacus } from "@aeacus/agent";
+import type { PactTerms } from "@aeacus/core";
+
+/** What this server learned when it bought a pact: enough to read and dispute it later by id. */
+export interface KnownPact {
+  terms: PactTerms;
+  deliveryReceipt?: string;
+  paymentTx?: string;
+}
+
+export interface ToolContext {
+  agent?: Aeacus;
+  /** The verifier this server trusts; `aeacus_buy` refuses sellers that name another. Env: `VERIFIER_ADDRESS`. */
+  verifierAddress?: string;
+  /** Reaches sellers (tests, proxies). Default: global fetch. */
+  fetchImpl?: typeof fetch;
+  /** Pacts bought through this server, by lower-case id. Lives as long as the server process. */
+  pacts?: Map<string, KnownPact>;
+}
+
+/**
+ * The four MCP behaviour hints, all required. Hosts warn users from these before invoking a tool and
+ * the OpenAI and Anthropic directories reject tools where any hint is missing, so a tool that does not
+ * state them is a tool that cannot be listed. Values describe what the handler does, not what it is
+ * meant to do: see the per-tool comments.
+ */
+export interface ToolAnnotations {
+  readOnlyHint: boolean;
+  destructiveHint: boolean;
+  idempotentHint: boolean;
+  openWorldHint: boolean;
+}
+
+/** A tool definition wired to the MCP server. */
+export interface ToolDefinition<Input extends z.ZodType = z.ZodType> {
+  name: string;
+  description: string;
+  annotations: ToolAnnotations;
+  input: Input;
+  inputSchema?: {
+    type: "object";
+    properties: Record<string, unknown>;
+    required?: string[];
+  };
+  handler: (input: z.infer<Input>, context?: ToolContext) => Promise<unknown>;
+}

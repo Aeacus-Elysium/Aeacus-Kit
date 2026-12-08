@@ -1,0 +1,58 @@
+name: e2e-elysium
+# Every scenario in e2e/src/scenarios.ts against the deployed contracts and services on Elysium.
+# Runs on demand and nightly. Configure it in the `elysium` environment: the variables below as
+# environment variables, the keys as secrets. With no buyer key the suite is skipped, not failed.
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: e2e-elysium
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: elysium
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413 # v6.1.0
+      - uses: actions/setup-node@1d0ff469b7ec7b3cb9d8673fde0c81c44821de2a # v4.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck && pnpm build
+      - name: Run every scenario on Elysium
+        env:
+          AEACUS_NETWORK: ${{ vars.AEACUS_NETWORK }}
+          AEACUS_CONFIRM_REAL_FUNDS: ${{ vars.AEACUS_CONFIRM_REAL_FUNDS }}
+          ELYSIUM_RPC_URL: ${{ vars.ELYSIUM_RPC_URL }}
+          USDC_ADDRESS: ${{ vars.USDC_ADDRESS }}
+          PACT_CONTRACT_ADDRESS: ${{ vars.PACT_CONTRACT_ADDRESS }}
+          REFUND_VAULT_ADDRESS: ${{ vars.REFUND_VAULT_ADDRESS }}
+          RECEIPT_ANCHOR_ADDRESS: ${{ vars.RECEIPT_ANCHOR_ADDRESS }}
+          SELLER_REGISTRY_ADDRESS: ${{ vars.SELLER_REGISTRY_ADDRESS }}
+          FACILITATOR_URL: ${{ vars.FACILITATOR_URL }}
+          FACILITATOR_API_KEY: ${{ secrets.FACILITATOR_API_KEY }}
+          VERIFIER_URL: ${{ vars.VERIFIER_URL }}
+          VERIFIER_ADDRESS: ${{ vars.VERIFIER_ADDRESS }}
+          EVIDENCE_REPO: ${{ vars.EVIDENCE_REPO }}
+          EVIDENCE_BRANCH: ${{ vars.EVIDENCE_BRANCH }}
+          EVIDENCE_BASE_URL: ${{ vars.EVIDENCE_BASE_URL }}
+          GITHUB_TOKEN: ${{ secrets.EVIDENCE_GITHUB_TOKEN }}
+          E2E_BUYER_PRIVATE_KEY: ${{ secrets.E2E_BUYER_PRIVATE_KEY }}
+          E2E_SELLER_PRIVATE_KEY: ${{ secrets.E2E_SELLER_PRIVATE_KEY }}
+          E2E_DELIVERY_PRIVATE_KEY: ${{ secrets.E2E_DELIVERY_PRIVATE_KEY }}
+        run: pnpm e2e:elysium
+      - uses: actions/upload-artifact@4cec3d8aa04e39d1a68397de0c4cd6fb9dce8ec1 # v4.6.1
+        if: always()
+        with:
+          name: e2e-elysium-report
+          path: e2e/elysium/reports/
+          if-no-files-found: ignore

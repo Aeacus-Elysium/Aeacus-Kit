@@ -1,0 +1,19 @@
+{
+  "name": "@aeacus/example-metered-minutes",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.ts"
+  },
+  "dependencies": {
+    "@aeacus/agent": "workspace:*",
+    "@aeacus/contracts-client": "workspace:*",
+    "@aeacus/core": "workspace:*",
+    "@aeacus/seller": "workspace:*",
+    "@aeacus/testing": "workspace:*",
+    "@x402/core": "2.28.0",
+    "hono": "^4.13.23",
+    "viem": "^2.58.10"
+  }
+}

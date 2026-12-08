@@ -1,0 +1,37 @@
+{
+  "name": "aeacus-kit",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.34.7",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "typecheck": "pnpm --filter @witness/core run typecheck && pnpm --filter @witness/core run build && tsc -p tsconfig.json",
+    "test": "vitest run",
+    "eval": "pnpm build && node services/verifier/eval/run.ts",
+    "lint": "eslint .",
+    "format": "prettier --check .",
+    "build": "pnpm --filter @witness/core run build && pnpm -r --filter \"./packages/*\" --filter @aeacus/verifier --filter @aeacus/facilitator run build",
+    "contracts:build": "pnpm --filter @aeacus/contracts run build && pnpm --filter @aeacus/contracts run export",
+    "contracts:check": "pnpm --filter @aeacus/contracts run build && node contracts/scripts/export-artifacts.mjs --check",
+    "contracts:test": "pnpm --filter @aeacus/contracts run test",
+    "devnet": "pnpm build && node packages/testing/src/devnet-cli.ts",
+    "demo": "pnpm build && node e2e/demo/run.ts",
+    "e2e:devnet": "pnpm build && vitest run --config e2e/devnet/vitest.config.ts",
+    "e2e:elysium": "vitest run --config e2e/elysium/vitest.config.ts",
+    "pack:release": "node scripts/pack-release.mjs",
+    "deploy": "pnpm build && node contracts/scripts/deploy.ts"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^3.0.3",
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.0.0",
+    "eslint": "^10.13.0",
+    "prettier": "^3.6.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.46.0",
+    "viem": "^2.58.10",
+    "vitest": "^5.0.5"
+  }
+}

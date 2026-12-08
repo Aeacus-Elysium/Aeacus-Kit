@@ -1,0 +1,45 @@
+{
+  "name": "@aeacus/seller",
+  "version": "0.3.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "test": "vitest run --root ../.. --dir .",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "@aeacus/contracts-client": "workspace:*",
+    "@aeacus/core": "workspace:*",
+    "@witness/core": "workspace:*",
+    "@x402/core": "2.28.0",
+    "viem": "^2.58.10"
+  },
+  "devDependencies": {
+    "@noble/curves": "1.9.1",
+    "@types/express": "^5.0.0",
+    "express": "^5.1.0",
+    "hono": "^4.13.23"
+  },
+  "peerDependencies": {
+    "express": "^5.0.0",
+    "hono": "^4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "express": {
+      "optional": true
+    },
+    "hono": {
+      "optional": true
+    }
+  },
+  "files": [
+    "dist"
+  ]
+}

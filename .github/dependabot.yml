@@ -1,0 +1,37 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: "/"
+    schedule:
+      interval: weekly
+    # Minor and patch updates arrive as one PR a week; a major comes alone, since it needs its own review.
+    groups:
+      npm-minor-patch:
+        update-types: ["minor", "patch"]
+    ignore:
+      # The types follow the runtime, Node 24 (`engines`, `.nvmrc`); move them when the runtime moves.
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
+      # viem 3 and OpenZeppelin 6 change signing and contract APIs; each moves as its own migration.
+      - dependency-name: "viem"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@openzeppelin/contracts"
+        update-types: ["version-update:semver-major"]
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+    # One PR for every action. Bumped apart, codeql-action's init and analyze ran different versions.
+    groups:
+      actions:
+        patterns: ["*"]
+  # The verifier image's base is pinned by digest (Scorecard Pinned-Dependencies); this keeps the
+  # digest moving instead of freezing it.
+  - package-ecosystem: docker
+    directory: "/services/verifier"
+    schedule:
+      interval: weekly
+    # Stay on the Node LTS line: Node 25 drops corepack, which the image build uses (#100).
+    ignore:
+      - dependency-name: node
+        update-types: ["version-update:semver-major"]

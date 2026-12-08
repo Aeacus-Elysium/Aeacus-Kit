@@ -1,0 +1,22 @@
+{
+  "id": "allow_prorata_7_of_3p",
+  "description": "Pro-rata delivery: 1 of 3 pages",
+  "condition": {
+    "kind": "document.translation",
+    "lang": "es",
+    "minPages": 3,
+    "maxUntranslatedSegments": 1
+  },
+  "cap": "0.30",
+  "reading": {
+    "detectedLanguage": "es",
+    "pageCount": 1,
+    "isTranslationOfSource": true,
+    "untranslatedSegments": 0,
+    "notes": "Partial pages"
+  },
+  "expected": {
+    "verdict": "ALLOW",
+    "amountUnits": "100000"
+  }
+}

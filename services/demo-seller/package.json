@@ -1,0 +1,28 @@
+{
+  "name": "@aeacus/demo-seller",
+  "version": "0.0.0",
+  "type": "module",
+  "private": true,
+  "license": "Apache-2.0",
+  "exports": {
+    ".": "./src/app.ts"
+  },
+  "scripts": {
+    "start": "node src/main.ts",
+    "test": "vitest run --root ../.. --dir .",
+    "build:vercel": "node scripts/build-vercel.mjs"
+  },
+  "dependencies": {
+    "@aeacus/core": "workspace:*",
+    "@aeacus/seller": "workspace:*",
+    "@hono/node-server": "^2.1.5",
+    "@x402/core": "2.28.0",
+    "hono": "^4.13.23",
+    "viem": "^2.58.10"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "@aeacus/testing": "workspace:*",
+    "@aeacus/contracts-client": "workspace:*"
+  }
+}

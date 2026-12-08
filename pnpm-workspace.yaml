@@ -1,0 +1,7 @@
+packages:
+  - "contracts"
+  - "packages/*"
+  - "services/*"
+  - "examples/*"
+  - "vendor/*"
+  - "e2e"

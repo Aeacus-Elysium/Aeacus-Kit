@@ -1,0 +1,39 @@
+{
+  "name": "@aeacus/verifier",
+  "version": "0.3.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "test": "vitest run --root ../.. --dir .",
+    "build:vercel": "node scripts/build-vercel.mjs",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "@aeacus/contracts-client": "workspace:*",
+    "@aeacus/core": "workspace:*",
+    "@hono/node-server": "^2.1.5",
+    "@witness/core": "workspace:*",
+    "hono": "^4.13.23",
+    "pg": "^8.23.1",
+    "viem": "^2.58.10",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.23.1",
+    "esbuild": "0.28.2",
+    "@aeacus/seller": "workspace:*",
+    "@noble/curves": "1.9.1",
+    "@aeacus/agent": "workspace:*",
+    "@aeacus/adapters": "workspace:*"
+  },
+  "files": [
+    "dist"
+  ]
+}

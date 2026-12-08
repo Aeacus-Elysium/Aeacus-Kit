@@ -1,0 +1,9 @@
+# Owners. Changes to money-moving code (contracts, hashing, signing, the verifier) need core-team review.
+*                                       @Aeacus/maintainers
+/packages/core/src/hashing.ts           @Aeacus/core
+/packages/seller/src/delivery.ts        @Aeacus/core
+/services/verifier/src/pipeline.ts      @Aeacus/core
+/services/verifier/src/sign.ts          @Aeacus/core
+/vendor/                                @Aeacus/core
+/contracts/                             @Aeacus/core
+/services/facilitator/                  @Aeacus/core

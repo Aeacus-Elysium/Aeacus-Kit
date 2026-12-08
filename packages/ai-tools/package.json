@@ -1,0 +1,65 @@
+{
+  "name": "@aeacus/ai-tools",
+  "version": "0.3.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "Aeacus's buyer tools for the Vercel AI SDK, LangChain.js and the OpenAI Agents SDK.",
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./vercel-ai": {
+      "source": "./src/vercel-ai.ts",
+      "types": "./dist/vercel-ai.d.ts",
+      "default": "./dist/vercel-ai.js"
+    },
+    "./langchain": {
+      "source": "./src/langchain.ts",
+      "types": "./dist/langchain.d.ts",
+      "default": "./dist/langchain.js"
+    },
+    "./openai-agents": {
+      "source": "./src/openai-agents.ts",
+      "types": "./dist/openai-agents.d.ts",
+      "default": "./dist/openai-agents.js"
+    }
+  },
+  "scripts": {
+    "test": "vitest run --root ../.. --dir .",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "@aeacus/agent": "workspace:*",
+    "@aeacus/mcp": "workspace:*",
+    "zod": "^4.1.0"
+  },
+  "files": [
+    "dist"
+  ],
+  "devDependencies": {
+    "@langchain/core": "1.5.1",
+    "@openai/agents": "0.23.1",
+    "@aeacus/seller": "workspace:*",
+    "@aeacus/testing": "workspace:*",
+    "ai": "7.0.188",
+    "hono": "^4.13.23"
+  },
+  "peerDependencies": {
+    "@langchain/core": ">=0.3",
+    "@openai/agents": ">=0.1",
+    "ai": ">=5"
+  },
+  "peerDependenciesMeta": {
+    "ai": {
+      "optional": true
+    },
+    "@langchain/core": {
+      "optional": true
+    },
+    "@openai/agents": {
+      "optional": true
+    }
+  }
+}

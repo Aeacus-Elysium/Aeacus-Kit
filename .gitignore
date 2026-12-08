@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.env
+.DS_Store
+coverage/
+
+# Vercel CLI link and Build Output
+.vercel
+.env*.local
+release/
+e2e/elysium/reports/
+
+# Contract build output (rebuilt by `pnpm contracts:build`)
+contracts/artifacts/
+contracts/cache/
+*.tsbuildinfo
+*.log
+*.tgz

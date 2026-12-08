@@ -1,0 +1,33 @@
+{
+  "name": "create-aeacus-seller",
+  "version": "0.3.0",
+  "description": "Scaffold a seller endpoint protected by a Aeacus pact",
+  "type": "module",
+  "license": "Apache-2.0",
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "create-aeacus-seller": "./dist/index.js"
+  },
+  "scripts": {
+    "test": "vitest run --root ../.. --dir .",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "files": [
+    "dist",
+    "template"
+  ],
+  "devDependencies": {
+    "@aeacus/core": "workspace:*",
+    "@aeacus/seller": "workspace:*",
+    "@types/express": "^5.0.0",
+    "@x402/core": "2.28.0",
+    "express": "^5.1.0",
+    "@aeacus/testing": "workspace:*"
+  }
+}

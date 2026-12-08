@@ -1,0 +1,31 @@
+{
+  "name": "@aeacus/facilitator",
+  "version": "0.3.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "x402 facilitator for Aeacus pacts on Elysium: verifies and settles Permit2-signed payments and relays pact contract calls.",
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "start": "node dist/main.js",
+    "test": "vitest run --root ../.. --dir .",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "@aeacus/contracts-client": "workspace:*",
+    "@aeacus/core": "workspace:*",
+    "@hono/node-server": "^2.1.5",
+    "@x402/core": "2.28.0",
+    "hono": "^4.13.23",
+    "viem": "^2.58.10",
+    "zod": "^4.1.0"
+  },
+  "files": [
+    "dist"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "allow_full_el",
+  "description": "Full translation in el",
+  "condition": {
+    "kind": "document.translation",
+    "lang": "el",
+    "minPages": 2,
+    "maxUntranslatedSegments": 0
+  },
+  "cap": "1.00",
+  "reading": {
+    "detectedLanguage": "el",
+    "pageCount": 2,
+    "isTranslationOfSource": true,
+    "untranslatedSegments": 0,
+    "notes": "Complete"
+  },
+  "expected": {
+    "verdict": "ALLOW",
+    "amountUnits": "1000000"
+  }
+}

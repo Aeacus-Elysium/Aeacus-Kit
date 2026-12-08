@@ -1,0 +1,59 @@
+name: Task
+description: A unit of work from ROADMAP.md
+labels: []
+body:
+  - type: input
+    id: task
+    attributes:
+      label: Roadmap task ID
+      description: The ID from ROADMAP.md (e.g. C-09). Add a new task to ROADMAP.md first if none fits.
+      placeholder: C-09
+    validations:
+      required: true
+  - type: dropdown
+    id: complexity
+    attributes:
+      label: Complexity
+      options:
+        - "trivial (100 pts)"
+        - "medium (150 pts)"
+        - "high (200 pts)"
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Why this is needed, with links to PRD / ARCHITECTURE sections.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Checkable conditions for "done", one checkbox each. Every CI gate passing and the ROADMAP.md update are always required.
+      value: |
+        - [ ] 
+        - [ ] Every CI gate passes
+        - [ ] `ROADMAP.md` updated: task status, progress counts, one Update log line
+    validations:
+      required: true
+  - type: textarea
+    id: tech-stack
+    attributes:
+      label: Tech stack
+      description: Languages, versions and tools the change touches.
+      value: |
+        - Node 24, TypeScript (strict), pnpm, zod 4
+        - Solidity 0.8 (Hardhat, OpenZeppelin 5), viem 2, `@x402/*`, Hono (verifier, facilitator), Express middleware
+        - Tests: Vitest (`pnpm test`), `pnpm typecheck`, `pnpm lint`
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Files involved
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope

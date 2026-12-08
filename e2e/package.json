@@ -1,0 +1,17 @@
+{
+  "name": "@aeacus/e2e",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@aeacus/adapters": "workspace:*",
+    "@aeacus/agent": "workspace:*",
+    "@aeacus/contracts-client": "workspace:*",
+    "@aeacus/core": "workspace:*",
+    "@aeacus/seller": "workspace:*",
+    "@hono/node-server": "^2.1.5",
+    "hono": "^4.13.23",
+    "viem": "^2.58.10"
+  }
+}

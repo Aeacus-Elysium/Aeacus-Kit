@@ -1,0 +1,22 @@
+{
+  "id": "allow_dialect_es-MX_for_es",
+  "description": "Dialect match: es-MX matches es",
+  "condition": {
+    "kind": "document.translation",
+    "lang": "es",
+    "minPages": 1,
+    "maxUntranslatedSegments": 0
+  },
+  "cap": "1.00",
+  "reading": {
+    "detectedLanguage": "es-MX",
+    "pageCount": 1,
+    "isTranslationOfSource": true,
+    "untranslatedSegments": 0,
+    "notes": "Dialect match"
+  },
+  "expected": {
+    "verdict": "ALLOW",
+    "amountUnits": "1000000"
+  }
+}

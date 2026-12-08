@@ -1,0 +1,22 @@
+{
+  "id": "allow_full_sv",
+  "description": "Full translation in sv",
+  "condition": {
+    "kind": "document.translation",
+    "lang": "sv",
+    "minPages": 2,
+    "maxUntranslatedSegments": 0
+  },
+  "cap": "1.00",
+  "reading": {
+    "detectedLanguage": "sv",
+    "pageCount": 2,
+    "isTranslationOfSource": true,
+    "untranslatedSegments": 0,
+    "notes": "Complete"
+  },
+  "expected": {
+    "verdict": "ALLOW",
+    "amountUnits": "1000000"
+  }
+}

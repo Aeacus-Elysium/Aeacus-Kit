@@ -1,0 +1,22 @@
+{
+  "id": "allow_full_da",
+  "description": "Full translation in da",
+  "condition": {
+    "kind": "document.translation",
+    "lang": "da",
+    "minPages": 2,
+    "maxUntranslatedSegments": 0
+  },
+  "cap": "1.00",
+  "reading": {
+    "detectedLanguage": "da",
+    "pageCount": 2,
+    "isTranslationOfSource": true,
+    "untranslatedSegments": 0,
+    "notes": "Complete"
+  },
+  "expected": {
+    "verdict": "ALLOW",
+    "amountUnits": "1000000"
+  }
+}

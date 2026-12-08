@@ -1,0 +1,34 @@
+Aeacus
+Copyright 2026 Aeacus contributors
+
+Aeacus-Kit runs on the Elysium EVM chain: the contracts are Solidity, and the TypeScript
+packages use viem, Permit2 and EIP-712.
+
+Aeacus builds on ideas, formats and code from the following projects.
+Each is credited here whether we use its code, its format or only its idea.
+
+Witness (Apache-2.0)
+  https://github.com/fabian416/witness - verdict-v1 envelope format, condition hashing,
+  "model reads, code decides" pattern; @witness/core vendored in vendor/witness-core from
+  commit 1f9a8e218244a3a97858378e85d4f63eb4912ca5 and adapted to EVM addresses and 6-decimal
+  amounts (see vendor/witness-core/UPSTREAM.md)
+
+Accensa (MIT)
+  https://github.com/accensa - the sorted-pair SHA-256 receipt Merkle format and the refund-vault
+  idea; Merkle conformance vectors in packages/core/test/vectors/accensa (MIT)
+
+OpenZeppelin Contracts (MIT)
+  https://github.com/OpenZeppelin/openzeppelin-contracts - EIP-712, ECDSA, SafeERC20, ReentrancyGuard
+
+Permit2 (MIT)
+  https://github.com/Uniswap/permit2 - signature-based token transfers (called, not copied)
+
+Ficha (MIT)
+  https://github.com/beto-rocha-blockchain - the idea of refunding unused units of a metered
+  service (re-implemented as signed usage vouchers; no code copied)
+
+Vespi (Apache-2.0)
+  https://github.com/andresanemic/vespi - human approval of agent spending (budget gate)
+
+BookerBob (MIT)
+  https://github.com/hustle1hustle/bookerbob-hackmeridian-2026 - proven-customer reputation

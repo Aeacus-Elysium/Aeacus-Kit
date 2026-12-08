@@ -1,0 +1,21 @@
+{
+  "name": "@aeacus/contracts",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "build": "hardhat build",
+    "test": "hardhat test solidity",
+    "export": "node scripts/export-artifacts.mjs",
+    "deploy": "node scripts/deploy.ts"
+  },
+  "devDependencies": {
+    "@openzeppelin/contracts": "5.6.1",
+    "forge-std": "github:foundry-rs/forge-std#v1.11.0",
+    "hardhat": "^3.24.0",
+    "viem": "^2.58.10",
+    "@aeacus/contracts-client": "workspace:*",
+    "@aeacus/core": "workspace:*"
+  }
+}

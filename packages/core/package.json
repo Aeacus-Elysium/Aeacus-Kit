@@ -1,0 +1,25 @@
+{
+  "name": "@aeacus/core",
+  "version": "0.3.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "test": "vitest run --root ../.. --dir .",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "@noble/curves": "1.9.1",
+    "viem": "^2.58.10",
+    "zod": "^4.1.0"
+  },
+  "files": [
+    "dist"
+  ]
+}
