@@ -22,7 +22,7 @@
     "viem": "^2.58.10"
   },
   "devDependencies": {
-    "@noble/curves": "1.9.1",
+    "@noble/curves": "2.5.0",
     "@types/express": "^5.0.0",
     "express": "^5.1.0",
     "hono": "^4.13.23"

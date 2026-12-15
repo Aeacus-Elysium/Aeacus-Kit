@@ -15,7 +15,7 @@
     "build": "tsc -p tsconfig.build.json"
   },
   "dependencies": {
-    "@noble/curves": "1.9.1",
+    "@noble/curves": "2.5.0",
     "viem": "^2.58.10",
     "zod": "^4.1.0"
   },

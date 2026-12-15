@@ -29,7 +29,7 @@
     "@types/pg": "^8.23.1",
     "esbuild": "0.28.2",
     "@aeacus/seller": "workspace:*",
-    "@noble/curves": "1.9.1",
+    "@noble/curves": "2.5.0",
     "@aeacus/agent": "workspace:*",
     "@aeacus/adapters": "workspace:*"
   },
