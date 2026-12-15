@@ -19,7 +19,7 @@
     "@aeacus/agent": "workspace:*",
     "@aeacus/core": "workspace:*",
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "viem": "^2.58.10",
+    "viem": "^2.58.13",
     "zod": "^4.1.0"
   },
   "files": [

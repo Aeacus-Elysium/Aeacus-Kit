@@ -16,9 +16,9 @@
     "@aeacus/core": "workspace:*",
     "@aeacus/seller": "workspace:*",
     "@hono/node-server": "^2.1.5",
-    "@x402/core": "2.28.0",
+    "@x402/core": "2.34.0",
     "hono": "^4.13.23",
-    "viem": "^2.58.10"
+    "viem": "^2.58.13"
   },
   "devDependencies": {
     "esbuild": "0.28.2",

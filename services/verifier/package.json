@@ -22,7 +22,7 @@
     "@witness/core": "workspace:*",
     "hono": "^4.13.23",
     "pg": "^8.23.1",
-    "viem": "^2.58.10",
+    "viem": "^2.58.13",
     "zod": "^4.1.0"
   },
   "devDependencies": {
