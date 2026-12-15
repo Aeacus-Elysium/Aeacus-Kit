@@ -21,7 +21,7 @@
     "@aeacus/core": "workspace:*",
     "@hono/node-server": "^2.1.5",
     "@x402/core": "2.28.0",
-    "hono": "^4.13.23",
+    "hono": "^5.0.2",
     "viem": "^2.58.10",
     "zod": "^4.1.0"
   },

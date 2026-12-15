@@ -44,7 +44,7 @@
     "@aeacus/seller": "workspace:*",
     "@aeacus/testing": "workspace:*",
     "ai": "7.0.188",
-    "hono": "^4.13.23"
+    "hono": "^5.0.2"
   },
   "peerDependencies": {
     "@langchain/core": ">=0.3",
