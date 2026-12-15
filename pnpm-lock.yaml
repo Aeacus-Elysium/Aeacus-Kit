@@ -49,7 +49,7 @@ importers:
         version: 5.6.1
       forge-std:
         specifier: github:foundry-rs/forge-std#v1.11.0
-        version: https://codeload.github.com/foundry-rs/forge-std/tar.gz/8e40513d678f392f398620b3ef2b418648b33e89
+        version: git+ssh://git@github.com/foundry-rs/forge-std.git#8e40513d678f392f398620b3ef2b418648b33e89
       hardhat:
         specifier: ^3.24.0
         version: 3.24.0
@@ -275,8 +275,8 @@ importers:
   packages/core:
     dependencies:
       '@noble/curves':
-        specifier: 1.9.1
-        version: 1.9.1
+        specifier: 2.5.0
+        version: 2.5.0
       viem:
         specifier: ^2.58.10
         version: 2.58.10(typescript@6.0.3)(zod@4.6.7)
@@ -355,8 +355,8 @@ importers:
         version: 2.58.10(typescript@6.0.3)(zod@4.6.7)
     devDependencies:
       '@noble/curves':
-        specifier: 1.9.1
-        version: 1.9.1
+        specifier: 2.5.0
+        version: 2.5.0
       '@types/express':
         specifier: ^5.0.0
         version: 5.0.6
@@ -508,8 +508,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/seller
       '@noble/curves':
-        specifier: 1.9.1
-        version: 1.9.1
+        specifier: 2.5.0
+        version: 2.5.0
       '@types/pg':
         specifier: ^8.23.1
         version: 8.23.1
@@ -520,8 +520,8 @@ importers:
   vendor/witness-core:
     dependencies:
       '@noble/curves':
-        specifier: 1.9.1
-        version: 1.9.1
+        specifier: 2.5.0
+        version: 2.5.0
       viem:
         specifier: ^2.58.10
         version: 2.58.10(typescript@6.0.3)(zod@4.6.7)
@@ -929,12 +929,20 @@ packages:
     resolution: {integrity: sha512-T/BoHgFXirb0ENSPBquzX0rcjXeM6Lo892a2jlYJkqk83LqZx0l1Of7DzlKJ6jkpvMrkHSnAcgb5JegL8SeIkQ==}
     engines: {node: '>= 20.19.0'}
 
+  '@noble/curves@2.5.0':
+    resolution: {integrity: sha512-5PmvPl+TYtKIANX9oGbLxmwjRI2LDwO4jtu5KdHZxm+jVKpRcs8BGlBj3kZjIPkYnVMyEzEzdSXHtsuhcMuidQ==}
+    engines: {node: '>= 20.19.0'}
+
   '@noble/hashes@1.8.0':
     resolution: {integrity: sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A==}
     engines: {node: ^14.21.3 || >=16}
 
   '@noble/hashes@2.2.0':
     resolution: {integrity: sha512-IYqDGiTXab6FniAgnSdZwgWbomxpy9FtYvLKs7wCUs2a8RkITG+DFGO1DM9cr+E3/RgADRpFjrKVaJ1z6sjtEg==}
+    engines: {node: '>= 20.19.0'}
+
+  '@noble/hashes@2.5.0':
+    resolution: {integrity: sha512-SJV8dKyHXdSX3YveupF9LGoP5fzCZVsB0uC9m30zc0b3/K6yElQq4VKAaCnw06yr2/sznoE7FrBBFRVtiUi7nA==}
     engines: {node: '>= 20.19.0'}
 
   '@nomicfoundation/edr-darwin-arm64@0.26.0':
@@ -1167,8 +1175,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@rolldown/pluginutils@1.1.1':
-    resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
+  '@rolldown/pluginutils@1.1.2':
+    resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
 
   '@scure/base@1.2.6':
     resolution: {integrity: sha512-g/nm5FgUa//MCj1gV09zTJTaM6KBAHqLN907YVQqf7zC49+DcO4B1so4ZX07Ef10Twr6nuqYEH9GEggFXA4Fmg==}
@@ -1666,8 +1674,8 @@ packages:
   flatted@3.6.1:
     resolution: {integrity: sha512-y+dSAAo8rcx1/R6Z3XbZkNN2bou7nx+EhemVqSpklBZdLCxJbtCG4WnuGXrDanpFht8umbN0+4BLlf8wtDoLhg==}
 
-  forge-std@https://codeload.github.com/foundry-rs/forge-std/tar.gz/8e40513d678f392f398620b3ef2b418648b33e89:
-    resolution: {gitHosted: true, tarball: https://codeload.github.com/foundry-rs/forge-std/tar.gz/8e40513d678f392f398620b3ef2b418648b33e89}
+  forge-std@git+ssh://git@github.com/foundry-rs/forge-std.git#8e40513d678f392f398620b3ef2b418648b33e89:
+    resolution: {commit: 8e40513d678f392f398620b3ef2b418648b33e89, repo: git@github.com:foundry-rs/forge-std.git, type: git}
     version: 1.11.0
 
   forwarded@0.2.0:
@@ -2144,8 +2152,8 @@ packages:
     resolution: {integrity: sha512-vCc54+qyIfKC5e2UN28AZKElwqjLINgiIV3RKI8pDu93TjaAJoB3QrgMzEBouy8yOKsXVXdAinO1QArJf9x5WA==}
     engines: {node: '>=16.20.0'}
 
-  postcss@8.5.34:
-    resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
+  postcss@8.5.35:
+    resolution: {integrity: sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQrwcojnCZFncJ0V5cdITS09TOST7mj1wm/lCCMPmwkYUX3kY5zdLifA==}
     engines: {node: ^10 || ^12 || >=14}
 
   postgres-array@2.0.0:
@@ -2910,9 +2918,15 @@ snapshots:
     dependencies:
       '@noble/hashes': 2.2.0
 
+  '@noble/curves@2.5.0':
+    dependencies:
+      '@noble/hashes': 2.5.0
+
   '@noble/hashes@1.8.0': {}
 
   '@noble/hashes@2.2.0': {}
+
+  '@noble/hashes@2.5.0': {}
 
   '@nomicfoundation/edr-darwin-arm64@0.26.0':
     optional: true
@@ -3122,7 +3136,7 @@ snapshots:
   '@rolldown/binding-win32-x64-msvc@1.3.4':
     optional: true
 
-  '@rolldown/pluginutils@1.1.1': {}
+  '@rolldown/pluginutils@1.1.2': {}
 
   '@scure/base@1.2.6': {}
 
@@ -3709,7 +3723,7 @@ snapshots:
 
   flatted@3.6.1: {}
 
-  forge-std@https://codeload.github.com/foundry-rs/forge-std/tar.gz/8e40513d678f392f398620b3ef2b418648b33e89: {}
+  forge-std@git+ssh://git@github.com/foundry-rs/forge-std.git#8e40513d678f392f398620b3ef2b418648b33e89: {}
 
   forwarded@0.2.0: {}
 
@@ -4109,7 +4123,7 @@ snapshots:
 
   pkce-challenge@5.0.2: {}
 
-  postcss@8.5.34:
+  postcss@8.5.35:
     dependencies:
       nanoid: 3.3.20
       picocolors: 1.1.1
@@ -4165,7 +4179,7 @@ snapshots:
   rolldown@1.3.4:
     dependencies:
       '@oxc-project/types': 0.160.0
-      '@rolldown/pluginutils': 1.1.1
+      '@rolldown/pluginutils': 1.1.2
     optionalDependencies:
       '@rolldown/binding-android-arm-eabi': 1.3.4
       '@rolldown/binding-android-arm64': 1.3.4
@@ -4378,7 +4392,7 @@ snapshots:
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
-      postcss: 8.5.34
+      postcss: 8.5.35
       rolldown: 1.3.4
       tinyglobby: 0.2.17
     optionalDependencies:
