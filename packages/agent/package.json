@@ -26,6 +26,6 @@
   ],
   "devDependencies": {
     "@aeacus/seller": "workspace:*",
-    "hono": "^4.13.23"
+    "hono": "^5.0.2"
   }
 }

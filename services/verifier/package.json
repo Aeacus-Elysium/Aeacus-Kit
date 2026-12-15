@@ -20,7 +20,7 @@
     "@aeacus/core": "workspace:*",
     "@hono/node-server": "^2.1.5",
     "@witness/core": "workspace:*",
-    "hono": "^4.13.23",
+    "hono": "^5.0.2",
     "pg": "^8.23.1",
     "viem": "^2.58.10",
     "zod": "^4.1.0"
