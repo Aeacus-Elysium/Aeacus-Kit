@@ -10,7 +10,7 @@
     "@aeacus/core": "workspace:*",
     "@aeacus/agent": "workspace:*",
     "@aeacus/adapters": "workspace:*",
-    "viem": "^2.58.10"
+    "viem": "^2.58.13"
   },
   "devDependencies": {
     "@aeacus/seller": "workspace:*",
