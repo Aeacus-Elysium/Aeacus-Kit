@@ -18,8 +18,8 @@
     "@aeacus/adapters": "workspace:*",
     "@aeacus/contracts-client": "workspace:*",
     "@aeacus/core": "workspace:*",
-    "@x402/core": "2.28.0",
-    "viem": "^2.58.10"
+    "@x402/core": "2.34.0",
+    "viem": "^2.58.14"
   },
   "files": [
     "dist"

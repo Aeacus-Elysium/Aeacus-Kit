@@ -6,7 +6,7 @@
   "license": "Apache-2.0",
   "dependencies": {
     "@noble/curves": "1.9.1",
-    "viem": "^2.58.10",
+    "viem": "^2.58.14",
     "zod": "^4.6.7"
   },
   "exports": {
