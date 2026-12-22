@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@noble/curves": "1.9.1",
-    "viem": "^2.58.10",
+    "viem": "^2.58.14",
     "zod": "^4.1.0"
   },
   "files": [

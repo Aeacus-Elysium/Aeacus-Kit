@@ -39,11 +39,11 @@
     "dist"
   ],
   "devDependencies": {
-    "@langchain/core": "1.5.1",
-    "@openai/agents": "0.23.1",
+    "@langchain/core": "1.5.6",
+    "@openai/agents": "0.24.0",
     "@aeacus/seller": "workspace:*",
     "@aeacus/testing": "workspace:*",
-    "ai": "7.0.188",
+    "ai": "7.1.15",
     "hono": "^4.13.23"
   },
   "peerDependencies": {

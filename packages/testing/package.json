@@ -23,10 +23,10 @@
     "@aeacus/core": "workspace:*",
     "@aeacus/seller": "workspace:*",
     "@aeacus/verifier": "workspace:*",
-    "@hono/node-server": "^2.1.5",
-    "@x402/core": "2.28.0",
-    "hardhat": "^3.24.0",
-    "viem": "^2.58.10",
+    "@hono/node-server": "^2.1.13",
+    "@x402/core": "2.34.0",
+    "hardhat": "^3.25.0",
+    "viem": "^2.58.14",
     "@witness/core": "workspace:*"
   },
   "devDependencies": {

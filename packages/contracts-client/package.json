@@ -24,6 +24,6 @@
   ],
   "dependencies": {
     "@aeacus/core": "workspace:*",
-    "viem": "^2.58.10"
+    "viem": "^2.58.14"
   }
 }
